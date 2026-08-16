@@ -74,11 +74,11 @@ In this healthcare analytics project, I build some dashoboards in tableau for fl
 
 [View My Flu Shot Dashboard](https://public.tableau.com/views/HealthcareFluShotAnalysis/Dashboard1?:showVizHome=no)
 
-[View Emergency Room Visit Dashboard](https://public.tableau.com/app/profile/yuan.hong1407/viz/ERDashboard_17056878215500/Dashboard1)
+[View My Emergency Room Visits Dashboard](https://public.tableau.com/views/EmergencyRoomVisitsDashboard_17869155922120/Dashboard1?:showVizHome=no)
 
-[View Encounter Dashboard 1](https://public.tableau.com/app/profile/yuan.hong1407/viz/EncounterDashboard1/Dashboard2)
+[View My Encounter Dashboard 1](https://public.tableau.com/views/EncounterDashboard1_17869157112960/Dashboard2?:showVizHome=no)
 
-[View Encounter Dashboard 2](https://public.tableau.com/app/profile/yuan.hong1407/viz/EncounterDashboard2/Dashboard1)
+[View My Encounter Dashboard 2](https://public.tableau.com/views/EncounterDashboard2_17869157295960/Dashboard1?:showVizHome=no)
 
 
 
