@@ -72,7 +72,7 @@ Finally I want to look at blood pressure management. Blood pressure is a key ind
 
 In this healthcare analytics project, I build some dashoboards in tableau for flu shots, emergency room visits, and encounters.
 
-[View Flu Shot Dashboard](https://public.tableau.com/app/profile/yuan.hong1407/viz/ImmunizationDashboard_17059437063380/Dashboard1)
+[View My Flu Shot Dashboard](https://public.tableau.com/views/HealthcareFluShotAnalysis/Dashboard1?:showVizHome=no)
 
 [View Emergency Room Visit Dashboard](https://public.tableau.com/app/profile/yuan.hong1407/viz/ERDashboard_17056878215500/Dashboard1)
 
